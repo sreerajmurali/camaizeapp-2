@@ -1,0 +1,12 @@
+region = "us-west-2"
+environment = "dev"
+instance_type = "t2.micro"
+ami_id = "ami-0c55b159cbfafe1f0"
+key_name = "my-key-pair"
+db_username = "admin"
+db_password = "password123"
+api_gateway_stage = "dev"
+cloudwatch_log_group = "/aws/dev"
+enable_cloudtrail = true
+enable_bedrock = false
+azure_app_registration_name = "DevAppRegistration"

@@ -1,0 +1,14 @@
+region = "us-west-2"
+environment = "staging"
+instance_type = "t2.micro"
+ami_id = "ami-0c55b159cbfafe1f0"
+key_name = "my-key-pair"
+desired_capacity = 2
+max_size = 3
+min_size = 1
+api_gateway_stage = "staging"
+cloudwatch_log_group_name = "/aws/staging/logs"
+cloudtrail_s3_bucket_name = "staging-cloudtrail-logs"
+amplify_app_name = "staging-amplify-app"
+bedrock_model_name = "staging-bedrock-model"
+azure_app_registration_name = "staging-azure-app"
